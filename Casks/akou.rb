@@ -1,7 +1,7 @@
 # Written by the akou release (https://github.com/GeiserX/akou/blob/main/scripts/bump-cask.ts).
 cask "akou" do
-  version "1.8.1"
-  sha256 "25c9009c7d6c4de9754301d4a4d083c673626db0bb5e420743bfdc83c44db92d"
+  version "1.8.2"
+  sha256 "d8837d15411d38403922c2db33c5937c86f96c635431546641a83c7dbef5e49a"
 
   url "https://github.com/GeiserX/akou/releases/download/v#{version}/akou-#{version}-macos-arm64.dmg"
   name "akou"
